@@ -217,10 +217,6 @@ The published image `vedikakulkarni23/secure-app:latest` (about 46.6 MB compress
 - Kubernetes deployment with manifest scanning and rollback.
 - Slack or email alerts, parallel scan stages, SBOM generation.
 
-## Demo video
-
-Link: _add here_
-
 ## Author
 
 Vedika Kulkarni
